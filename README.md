@@ -19,14 +19,17 @@ Educational layout mockup; not affiliated with the brand; names/logos belong to 
 
 ## Screenshots
 
-<p><img src="docs/screenshots/home-desktop.png" width="560" alt="home-desktop"></p>
+<p>
+  <img src="docs/screenshots/home-desktop.png" width="560" alt="home-desktop">
+  <img src="docs/screenshots/home-mobile.png" width="170" alt="home-mobile">
+</p>
 
 ## Features
 
-- Hero section: "Celebrate the launch of Solana NFTs" with a Mint Now button
-- Sections: "From Developers to Holders" card, Connect Your Wallet, Instruction, Claim the Solana NFTs
+- Hero section: "Celebrate the launch of Solana NFTs" headline with a Learn more button
+- Sections: "From Developers to Holders" card, Wallet connection (demo), How it works, closing block
 - Gradient buttons and SVG artwork
-- Desktop-oriented layout: the stylesheet has no media queries, so it is not responsive
+- Responsive layout: breakpoints at 1320, 1199, 1024, 768 and 480 px (stacked sections, fluid images, shorter header); no horizontal scroll at 390 and 320 px
 
 ## Tech stack
 
@@ -72,4 +75,4 @@ Other pages from the same crypto landing-page practice series:
 
 - Educational layout mockup; not affiliated with the brand; names/logos belong to their owners.
 - Made with the Yandex Practicum web development stack (HTML, CSS, JS, Git, Flexbox, Grid, BEM).
-- `index.html` references `js/main.js`, which is not in the repository. A mobile screenshot is omitted because the layout is not adapted to narrow screens.
+- The page has no scripts. Illustrations are neutral placeholder SVGs; the artwork photo is part of the original layout.
