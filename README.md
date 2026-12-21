@@ -75,4 +75,4 @@ Other pages from the same crypto landing-page practice series:
 
 - Educational layout mockup; not affiliated with the brand; names/logos belong to their owners.
 - Made with the Yandex Practicum web development stack (HTML, CSS, JS, Git, Flexbox, Grid, BEM).
-- The page has no scripts. Illustrations are neutral placeholder SVGs; the artwork photo is part of the original layout.
+- The page has no scripts. Illustrations are neutral placeholder SVGs; the card artwork uses a generated neutral avatar placeholder (no real person).
